@@ -1,0 +1,19 @@
+{
+  "name": "scrap-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start-dev": "vite --mode development",
+    "start-prod": "tsc && vite build --mode production",
+    "start-preview": "vite preview --mode production"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "@types/axios": "^0.9.36",
+    "axios": "^1.11.0"
+  }
+}
